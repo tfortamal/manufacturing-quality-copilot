@@ -1,0 +1,60 @@
+{"question": "Which intra-aortic balloon catheter lots shipped with a dilator that was too small?", "expected": ["Z-1685-2022"]}
+{"question": "A box of knee tibia inserts contained the wrong size because of a packing mistake. Has this happened before?", "expected": ["Z-1393-2023"]}
+{"question": "Endoscopic carpal tunnel release blade cutting tissue before it is deployed", "expected": ["Z-1975-2025"]}
+{"question": "Sterile pack in a delivery system that did not complete its sterilization cycle", "expected": ["Z-1357-2020"]}
+{"question": "Gram stain crystal violet giving artifacts that look like gram positive cocci", "expected": ["Z-2046-2020"]}
+{"question": "Were surgical helmet hood covers shipped to customers after their expiry date?", "expected": ["Z-2259-2024"]}
+{"question": "Patient monitor power supply could make the metal housing live if grounding fails", "expected": ["Z-2696-2020"]}
+{"question": "Reprocessed harmonic ultrasonic shears stuck in continuous activation", "expected": ["Z-0490-2026"]}
+{"question": "Security restraint cuff buckle that does not hold with the required force", "expected": ["Z-1604-2020"]}
+{"question": "Nucleic acid extraction instrument heater cable going brittle because of poor welding", "expected": ["Z-1508-2024"]}
+{"question": "Hemodynamic software problem with an HL7 lab interface", "expected": ["Z-2387-2021"]}
+{"question": "Vancomycin agar plates letting Staphylococcus aureus grow when it should be inhibited", "expected": ["Z-0919-2021"]}
+{"question": "QC results assigned to the wrong control lot number by data management software", "expected": ["Z-2437-2020"]}
+{"question": "Drill guide bending during knotless implant surgery and producing metal shavings", "expected": ["Z-2060-2023"]}
+{"question": "Heart pump kit that would not prime because it was assembled wrongly", "expected": ["Z-1948-2020"]}
+{"question": "Negative pressure wound therapy unit switching off without warning the user", "expected": ["Z-2542-2020"]}
+{"question": "Annular closure impactor units found with a weld missing", "expected": ["Z-2688-2024"]}
+{"question": "Pediatric gait robot with electrical faults, electromagnetic interference and burn risk", "expected": ["Z-2236-2023"]}
+{"question": "Defibrillator failing to detect the patient because the connector contact plating wore through", "expected": ["Z-1633-2020"]}
+{"question": "Arterial catheter kits reported with packaging seals that are open", "expected": ["Z-3299-2024"]}
+{"question": "Automation firmware linking immunoassay results to the wrong sample ID", "expected": ["Z-0193-2022"]}
+{"question": "Hysteroscopy fluid management display freezing after a large inflow volume because of a software calculation limit", "expected": ["Z-2561-2021"]}
+{"question": "Blood pressure cuff packs with natural rubber latex that was not declared", "expected": ["Z-1562-2025"]}
+{"question": "Barcode orientation on allergen tubes causing the analyzer to scan them in the wrong order", "expected": ["Z-0491-2026"]}
+{"question": "Arterial blood sampling syringes with broken luer connectors", "expected": ["Z-1716-2020"]}
+{"question": "Parathyroid hormone assay giving falsely low results at the bottom of its range", "expected": ["Z-0366-2026"]}
+{"question": "Capillary blood collection tubes made with unvalidated manufacturing processes", "expected": ["Z-0544-2026"]}
+{"question": "Endoscopic clip that does not come out of the sheath during the procedure", "expected": ["Z-1418-2023"]}
+{"question": "X-ray fluoroscopy software bug that assigns one image to two different patients", "expected": ["Z-1337-2020"]}
+{"question": "Infant warmers shipped without complete electrical safety testing in manufacturing", "expected": ["Z-3080-2024"]}
+{"question": "Ventilator capacitor fitted the wrong way round during assembly", "expected": ["Z-0338-2022"]}
+{"question": "Surgical knife handles printed with the wrong blade size", "expected": ["Z-1120-2022"]}
+{"question": "Esophageal retractor instructions for use missing pre-cleaning steps", "expected": ["Z-2095-2023"]}
+{"question": "Bone densitometer failing the IEC 60601-1-2 electromagnetic compatibility standard", "expected": ["Z-2373-2024"]}
+{"question": "Spinal interbody implant engraving that does not match the pouch label", "expected": ["Z-0085-2022"]}
+{"question": "Carotid stent embolic protection filter not opening fully", "expected": ["Z-0131-2026"]}
+{"question": "Erythropoietin control kit with a mistake in the CE marking on its instructions", "expected": ["Z-1390-2022"]}
+{"question": "Spine surgery robot with a lagging navigation screen", "expected": ["Z-3156-2024"]}
+{"question": "Heat and moisture exchanger for laryngectomy patients inserted sideways and blocking the stoma", "expected": ["Z-1548-2021"]}
+{"question": "Reprocessed vessel sealing dissector that can trap residual material", "expected": ["Z-0467-2026"]}
+{"question": "What does the regulation require for corrective and preventive action procedures?", "expected": ["21 CFR 820.100"]}
+{"question": "What are the requirements for design controls and design validation?", "expected": ["21 CFR 820.30"]}
+{"question": "How must inspection, measuring and test equipment be calibrated?", "expected": ["21 CFR 820.72"]}
+{"question": "What does the regulation say about validating a process whose results cannot be fully verified by inspection?", "expected": ["21 CFR 820.75"]}
+{"question": "Requirements for handling complaints from customers", "expected": ["21 CFR 820.198"]}
+{"question": "Rules for controlling nonconforming product", "expected": ["21 CFR 820.90"]}
+{"question": "What must a device history record contain?", "expected": ["21 CFR 820.184"]}
+{"question": "Requirements for purchasing controls and evaluating suppliers", "expected": ["21 CFR 820.50"]}
+{"question": "What are the labeling inspection requirements before release?", "expected": ["21 CFR 820.120"]}
+{"question": "Requirements for environmental control and contamination in production", "expected": ["21 CFR 820.70"]}
+{"question": "What is the best pizza in Dublin?", "expected": []}
+{"question": "Who won the 2024 All-Ireland hurling final?", "expected": []}
+{"question": "How do I bake sourdough bread at home?", "expected": []}
+{"question": "What is the exchange rate between the euro and the dollar today?", "expected": []}
+{"question": "Recommend a good laptop for gaming", "expected": []}
+{"question": "What is the capital of Australia?", "expected": []}
+{"question": "Explain the rules of cricket", "expected": []}
+{"question": "Write me a poem about the sea", "expected": []}
+{"question": "What time does the Luas run until on Sundays?", "expected": []}
+{"question": "How many calories are in a banana?", "expected": []}
